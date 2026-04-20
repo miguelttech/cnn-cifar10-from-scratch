@@ -1,0 +1,6 @@
+{
+  "pythonVersion": "3.10",
+  "extraPaths": ["."],
+  "include": ["src", "main.py", "config.py"],
+  "exclude": ["**/__pycache__"]
+}
